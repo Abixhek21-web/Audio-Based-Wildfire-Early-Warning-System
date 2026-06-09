@@ -1,0 +1,21 @@
+remove dir proce
+rmdir /s /q data\processed
+
+
+
+train for processing: python data_prep.py --src_dir data/raw --out_dir data/processed --dur 3.0
+
+
+
+training code : python train.py --data_dir data/processed --models_dir models --epochs 40 --batch 16
+ real time : python inference_realtime.py --model models/best_model.h5 --chunk 3.0 --env forest
+
+
+
+wav file check : python test_with_wav.py
+ mic healh : python mic_test.py
+
+
+
+
+

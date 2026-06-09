@@ -1,0 +1,6 @@
+                                                                      steamlab 1.0
+
+1.if stock overs automatically stock will get for vendo
+2.negotiation - suggestion based on demand or more no of orders
+3.simulation - predicting chances of failing orders
+4.asking customer for scheduling orders - Scheduling
